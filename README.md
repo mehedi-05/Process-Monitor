@@ -1,6 +1,7 @@
 # Process and System Monitor (Mini htop) with Process Lifecycle and Zombie Demonstration
 
-> **Operating Systems Project — Sol 6.1**  git add README.md
+> **Operating Systems Lab Project — CSE-322** 
+> **Team:** Sol 6.1
 > Developed by **Mehedi Hasan**  
 > **ID:** 242-115-250  
 > **Batch:** CSE-61st   
@@ -8,7 +9,7 @@
 > **Department:** Computer Science and Engineering (CSE)  
 > **Metropolitan University, Sylhet, Bangladesh**
 
-A Linux-based process and system monitoring application developed using **C++17**. The project demonstrates Linux process management, system monitoring, process control, parent-child relationships, and process lifecycle behavior through a terminal-based interface.
+A Linux-based process and system monitoring application developed using **C++17**. The project demonstrates Linux process management, system monitoring, process control, parent-child relationships and process lifecycle behavior through a terminal-based interface.
 
 The application reads process and system information directly from the Linux `/proc` filesystem and uses POSIX system calls to interact with real processes.
 
@@ -447,4 +448,5 @@ Department of Computer Science and Engineering (CSE)
 Metropolitan University, Sylhet, Bangladesh
 
 **Project:** Process and System Monitor (Mini htop) with Process Lifecycle and Zombie Demonstration  
-**Course:** Operating Systems (Sol 6.1)
+**Course:** Operating Systems   
+**Course Code:** CSE-322
