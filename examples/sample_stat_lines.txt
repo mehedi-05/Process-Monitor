@@ -1,0 +1,8 @@
+# Sample /proc/<pid>/stat lines (52 fields each) used to explain the parser.
+# Field numbers count from 1 over the WHOLE line: 3=state 4=ppid 14=utime 15=stime 19=nice 22=starttime 24=rss
+# 1) normal name
+4242 (bash) S 1000 4242 4242 34816 4242 4194560 1000 0 0 0 111 222 0 0 20 0 3 0 987654 12345678 321 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 17 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+# 2) name with spaces and parentheses  ->  comm = "a (b) c"
+77 (a (b) c) R 5 77 77 0 -1 4194304 0 0 0 0 1 2 0 0 20 0 1 0 10 4096 4 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 17 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+# 3) a zombie (state Z): memory fields are 0
+1520 (zombie_demo) Z 1518 1518 1513 34816 1513 4227076 0 0 0 0 0 0 0 0 20 0 1 0 39887 0 0 18446744073709551615 0 0 0 0 0 0 0 0 0 0 0 0 17 0 0 0 0 0 0 0 0 0 0 0 0 0 0
