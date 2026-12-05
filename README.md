@@ -1,7 +1,7 @@
 # Process and System Monitor (Mini htop) with Process Lifecycle and Zombie Demonstration
 
 > **Operating Systems Lab Project — CSE-322**   
-> **Team:** Sol 6.1 
+> **Team:** Sol 6.1     
 > Developed by **Mehedi Hasan**  
 > **ID:** 242-115-250  
 > **Batch:** CSE-61st   
