@@ -1,10 +1,10 @@
 # Process and System Monitor (Mini htop) with Process Lifecycle and Zombie Demonstration
 
-> **Operating Systems Project — Sol 6.1**  
+> **Operating Systems Project — Sol 6.1**  git add README.md
 > Developed by **Mehedi Hasan**  
 > **ID:** 242-115-250  
-> **Batch:** CSE-61st
-> **Section:** E
+> **Batch:** CSE-61st   
+> **Section:**  
 > **Department:** Computer Science and Engineering (CSE)  
 > **Metropolitan University, Sylhet, Bangladesh**
 
