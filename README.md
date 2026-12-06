@@ -361,6 +361,7 @@ Free memory and available memory represent different measurements.
 
 ---
 
+
 ## Project Structure
 
 ```text
@@ -369,6 +370,7 @@ Process-Monitor/
 ├── Makefile
 ├── README.md
 ├── .gitignore
+├── Process_Monitor_Presentation_Slides.pptx
 │
 ├── docs/
 │   ├── AI_USAGE_LOG.md
@@ -376,7 +378,8 @@ Process-Monitor/
 │   ├── DEMO_GUIDE.md
 │   ├── DESIGN.md
 │   ├── PROPOSAL.md
-│   └── TEST_REPORT.md
+│   ├── TEST_REPORT.md
+│   └── Process_Monitor_Presentation_Slides.pdf
 │
 ├── examples/
 │   ├── sample_meminfo.txt
