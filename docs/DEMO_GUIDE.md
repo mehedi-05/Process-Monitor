@@ -1,6 +1,6 @@
 # Teacher Demonstration Guide (3-minute demo)
 
-Before the demo: `make clean && make`, open **two terminals** in the project folder, make the font large. Have `docs/VIVA_GUIDE.md` open.
+Before the demo: `make clean && make`, open **two terminals** in the project folder, and make the font large. Review `docs/CODE_EXPLANATIONS.md` before the presentation.
 
 ## Demo 1 - CPU monitoring and process control (about 1.5 min)
 1. Terminal B: `yes > /dev/null &` -> note the PID, e.g. `[1] 4321`.
@@ -20,6 +20,6 @@ Before the demo: `make clean && make`, open **two terminals** in the project fol
 6. Say orphan vs zombie; optionally run `./bin/zombie_demo --orphan` and show PPID change.
 
 ## If something fails
-* Backup: run `bash tests/integration_tests.sh` output is in `tests/integration_results.txt`; also record a screen video before the presentation (Common Rules ask for a backup recording).
+* Backup: Run `bash tests/integration_tests.sh` to execute the integration tests. Keep the terminal output available as test evidence.
 * `Permission denied` when signalling: you are targeting another user's process; use your own `yes`.
 * Terminal looks broken after a crash: type `reset`.

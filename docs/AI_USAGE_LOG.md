@@ -19,7 +19,7 @@
 | Activity | Student's Contribution / Verification |
 |---|---|
 | Build Verification | Built the project on Ubuntu using the provided Makefile and checked the build output. |
-| Unit Testing | Ran `make test` and verified that all 23 tests passed with 0 failures. |
+| Unit Testing | Ran `make test` as the `nobody` user and verified that all 23 unit tests passed with 0 failures. Running as root resulted in 22 passed and 1 skipped. |
 | Zombie Process Demonstration | Ran the zombie process demonstration on Ubuntu and observed the zombie state and its cleanup using `waitpid()`. |
 | Source Code Review | Reviewed selected source files with AI assistance and studied important functions, system calls, and implementation details. |
 | Feature Verification | Tested important interactive features, including process monitoring, filtering, sorting, and process control. |
