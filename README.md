@@ -362,6 +362,9 @@ Free memory and available memory represent different measurements.
 ---
 
 
+## Project Structure
+
+```text
 Process-Monitor/
 │
 ├── Makefile
